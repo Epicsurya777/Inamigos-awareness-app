@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: InAmigos Foundation",
+  "description": "A feature-rich NGO website for InAmigos Foundation under the theme Uniting Minds for Change, displaying social impact campaigns, education support, animal rescue, and community development projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
